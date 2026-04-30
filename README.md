@@ -25,4 +25,5 @@ El mal condicionamiento simula datos redundantes o colineales.
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+
+python3 -m streamlit run app.py
